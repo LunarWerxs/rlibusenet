@@ -4,7 +4,7 @@
 
 ### Native Rust Usenet library powering [rbittorrent](https://github.com/LunarWerxs/rbittorrent).
 
-Hand it an `.nzb` and get verified, unpacked files — NNTP over TLS, yEnc, PAR2 repair, and archive extraction in one pure Rust pipeline.
+Hand it an `.nzb` and get verified, unpacked files: NNTP over TLS, yEnc, PAR2 repair, and archive extraction in one pure Rust pipeline.
 
 [![Built with Rust](https://img.shields.io/badge/Rust-DEA584?logo=rust&logoColor=222)](https://rbt.lunarwerx.com/)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6)](https://rbt.lunarwerx.com/)
@@ -44,6 +44,6 @@ This repository hosts public documentation, licensing, and the issue tracker for
 
 ## Licensing
 
-- **Proprietary — All Rights Reserved** by **LunarWerx LLC**: see [LICENSE](LICENSE).
+- **Proprietary, All Rights Reserved** by **LunarWerx LLC**: see [LICENSE](LICENSE).
 - Free for personal and qualified non-profit use when run inside official `rbittorrent` builds.
 - Commercial SDK, OEM, and enterprise licensing: see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) and [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
