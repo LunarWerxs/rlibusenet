@@ -1,0 +1,40 @@
+name: Library Bug Report
+description: Report an NNTP, yEnc, PAR2, or archive unpack issue in rlibusenet
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove Usenet provider credentials and API keys from logs before posting. For desktop/Web UI issues, please open an issue in [LunarWerxs/rbittorrent](https://github.com/LunarWerxs/rbittorrent/issues).
+  - type: input
+    id: version
+    attributes:
+      label: rbittorrent / rlibusenet Version
+      placeholder: e.g. rbittorrent 2.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11 x64
+        - Windows 10 x64
+        - Linux x64
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: true

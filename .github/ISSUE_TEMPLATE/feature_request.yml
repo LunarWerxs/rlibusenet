@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a Usenet library feature or format improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like rlibusenet to support?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - NNTP / TLS / provider failover
+        - NZB parsing / job pipeline
+        - yEnc decoding
+        - PAR2 verification & repair
+        - Archive extraction (RAR / ZIP / 7z)
+        - Other
+    validations:
+      required: true

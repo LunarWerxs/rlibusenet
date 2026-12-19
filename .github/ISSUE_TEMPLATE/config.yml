@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: rbittorrent (Desktop & Server App)
+    url: https://github.com/LunarWerxs/rbittorrent
+    about: Official downloads, release notes, and app-level issue tracker.
+  - name: Website
+    url: https://rbt.lunarwerx.com/
+    about: Product overview, benchmarks, and interactive demo.
+  - name: Commercial Licensing
+    url: https://rbt.lunarwerx.com/business
+    about: Commercial licensing for businesses, seedboxes, and appliance vendors.
+  - name: Discord Community
+    url: https://discord.gg/PsWpeNUzhk
+    about: Questions, discussions, and release announcements.
