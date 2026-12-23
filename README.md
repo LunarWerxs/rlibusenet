@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.svg" width="112" alt="rlibusenet icon">
+
 # rlibusenet
 
 ### Native Rust Usenet library powering [rbittorrent](https://github.com/LunarWerxs/rbittorrent).
